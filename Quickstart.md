@@ -1,6 +1,6 @@
 1. Install [Python 3.6+](https://www.python.org/downloads/) and [FFmpeg](https://www.ffmpeg.org/download.html)
-2. Get a bot token from Discord. Make sure to spread some panda love by naming your bot `Music Panda` and by using the provided image as its avatar ! :)
-3. Add the bot to your server
+2. [Get a bot token from Discord](https://github.com/PapyrusThePlant/MusicPanda/wiki/Creating-a-bot-account). Make sure to spread some panda love by naming your bot `Music Panda` and by using the provided image as its avatar ! :)
+3. [Add the bot to your server](https://github.com/PapyrusThePlant/MusicPanda/wiki/Creating-a-bot-account#inviting-a-bot-to-a-server)
 4. Clone the repository or download the ZIP file and extract it (cloning is preferred, easier future updates for you)
 5. Open the bot's folder
 6. Create a file file named `conf.json` as follow :
@@ -11,4 +11,4 @@
         }
     ```
     Note that the bot will always recognise its mention as a prefix
-7. Execute `run_linux_mac.bat` or `run_windows.sh` depending on your OS
+7. Execute `run_linux_mac.sh` or `run_windows.bat` depending on your OS
