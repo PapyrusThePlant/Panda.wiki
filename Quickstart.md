@@ -1,4 +1,4 @@
-1. Install [Python 3.6+](https://www.python.org/downloads/) and [FFmpeg](https://www.ffmpeg.org/download.html)
+1. Install [Python 3.6+](https://www.python.org/downloads/), [FFmpeg](https://www.ffmpeg.org/download.html) and [Git](https://git-scm.com/downloads)
 2. [Get a bot token from Discord](https://github.com/PapyrusThePlant/MusicPanda/wiki/Creating-a-bot-account).  
 Make sure to spread some panda love by naming your bot `Music Panda` and by using the provided image as its avatar ! :)
 3. [Add the bot to your server](https://github.com/PapyrusThePlant/MusicPanda/wiki/Creating-a-bot-account#inviting-a-bot-to-a-server)
