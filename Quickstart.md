@@ -8,7 +8,7 @@ Make sure to spread some panda love by naming your bot `Panda` or `Music Panda` 
     ```json
         {
         "prefix": "insert a custom command prefix here",
-        "token": "copy your bot token here"
+        "token": "copy your bot token here",
         "extensions": ["music"]
         }
     ```
