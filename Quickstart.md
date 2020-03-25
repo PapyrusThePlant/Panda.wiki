@@ -4,7 +4,8 @@ Make sure to spread some panda love by naming your bot `Panda` or `Music Panda` 
 3. [Add the bot to your server](https://github.com/PapyrusThePlant/Panda/wiki/Creating-a-bot-account#inviting-a-bot-to-a-server)
 4. [Get the bot](https://github.com/PapyrusThePlant/Panda/wiki/Getting-the-bot)
 5. Open the bot's folder
-6. Create a file file named `conf.json` as follow :
+6. Create the folder `conf` and the folder `logs`
+7. Inside the `conf` folder, create a file file named `panda.json` as follow :
     ```json
         {
         "prefix": "insert a custom command prefix here",
@@ -13,4 +14,4 @@ Make sure to spread some panda love by naming your bot `Panda` or `Music Panda` 
         }
     ```
     Note that the bot will always recognise its mention as a prefix
-7. Execute `run_linux_mac.sh` or `run_windows.bat` depending on your OS
+8. Execute `run_linux_mac.sh` or `run_windows.bat` depending on your OS
