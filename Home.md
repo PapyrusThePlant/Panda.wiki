@@ -1,6 +1,6 @@
-### Welcome to the Music Panda wiki !
+### Welcome to the Panda wiki !
 
-This wiki compiles information relative to Music Panda's installation and issues troubleshooting. Use the sidebar on the right to navigate between the different pages of the wiki.
+This wiki compiles information relative to Panda's installation and issues troubleshooting. Use the sidebar on the right to navigate between the different pages of the wiki.
 
 ### Still need help?
 
