@@ -13,7 +13,8 @@ git clone https://github.com/PapyrusThePlant/Panda
 This will create a folder named `Panda` containing this repository.
 
 ## Updating
-Open a terminal in your bot's folder (on Windows use Git Bash) and simply type
+Open a terminal in your bot's folder (on Windows use Git Bash) and simply type.
 ```
 git pull
 ```  
+qwe
