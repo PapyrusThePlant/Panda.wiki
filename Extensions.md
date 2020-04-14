@@ -4,12 +4,12 @@ If you want to propose for new extensions, feel free to join the [support server
 Three management commands are available at all time in Panda : `load`, `unload` and `reload`. They are pretty self explanatory.
 
 ## Music
-Simple music player for your voice chat parties, playlists, basic player controls.
+Simple to use music player for your voice chat parties.
 
 ## Twitter
 Allows you to follow Twitter accounts and forward their tweets in a channel of your choice.
 
-This extension needs some extra setup to allow the bot to access the Twitter api to search for users and receive the tweets:
+This extension needs some extra setup to allow the bot to access the Twitter API to search for users and receive the tweets:
 
 1. Head to https://developer.twitter.com/, hover your account's name on the top right and click on `Apps`.  
 You may need to [apply for a developer account](https://developer.twitter.com/en/apply-for-access) to access this page.
