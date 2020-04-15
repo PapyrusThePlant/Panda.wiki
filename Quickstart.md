@@ -9,7 +9,7 @@ Make sure to spread some panda love by naming your bot `Panda` or `Music Panda` 
         {
         "prefix": "insert a custom command prefix here",
         "token": "copy your bot token here",
-        "extensions": []
+        "extensions": ["core"]
         }
     ```
     Note that the bot will always recognise its mention as a prefix

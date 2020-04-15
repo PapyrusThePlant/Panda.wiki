@@ -1,10 +1,16 @@
 Extensions are categorised sets of commands that add behaviour to Panda.   
 If you want to propose for new extensions, feel free to join the [support server](https://discord.gg/AvAsTHW) to do so.
 
-Three management commands are available at all time in Panda : `load`, `unload` and `reload`. They are pretty self explanatory.
+## Core
+The core features of the bot that should always be loaded.
+
+Includes and `info` command to display some info about the bot and management commands to `load`, `unload` and `reload` extensions.
 
 ## Music
 Simple to use music player for your voice chat parties.
+
+The `play` command accepts url that youtube-dl supports and search queries that will be executed on youtube to play the first result.
+The extension provides volume control, a playlist feature that queues up songs to play and voting to skip the current song.
 
 ## Twitter
 Allows you to follow Twitter accounts and forward their tweets in a channel of your choice.
